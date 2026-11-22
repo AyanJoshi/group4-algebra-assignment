@@ -1,0 +1,46 @@
+Matrix dimension 800
+Seed 123456
+Field order 1331
+Modulus 4 + 1*x^1 + 1*x^3
+Generating A and B
+Generation seconds 0.074636
+Computing C = A * B
+Product seconds 8.727080
+Computing det(A)
+det(A) = 4 + 1*x^1 + 1*x^2
+Coefficients [4, 1, 1]
+Seconds 1.182941
+Computing det(B)
+det(B) = 5 + 4*x^1 + 1*x^2
+Coefficients [5, 4, 1]
+Seconds 1.169276
+Computing det(C)
+det(C) = 1*x^1 + 1*x^2
+Coefficients [0, 1, 1]
+Seconds 1.167044
+det(A) * det(B) = 1*x^1 + 1*x^2
+Identity verified true
+Total seconds 12.321286
+	Command being timed: "build-v2/src/algebra_determinants"
+	User time (seconds): 12.32
+	System time (seconds): 0.00
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:12.32
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 15668
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 2970
+	Voluntary context switches: 1
+	Involuntary context switches: 6
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
